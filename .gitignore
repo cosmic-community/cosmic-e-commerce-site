@@ -1,0 +1,9 @@
+// .gitignore
+.next
+out
+node_modules
+.cache
+.vscode
+.env
+.env.local
+.env.*.local
